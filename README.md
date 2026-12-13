@@ -58,7 +58,7 @@ Example: 350 kWh with a 2% rebate gives total charges of RM 102.80 and a final c
 
 ## Download
 
-- APK: _link will be added after the v1.0.0 release_
+- APK: [Download VoltSense v1.0.0](https://github.com/muhdnasrullah162-crypto/Ind_Lab_Assignment-MNasrullah/releases/latest)
 - Demo video (YouTube): _link will be added after the video is uploaded_
 
 ## Developer
