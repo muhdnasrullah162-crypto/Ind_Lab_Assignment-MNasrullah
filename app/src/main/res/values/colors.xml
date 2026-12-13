@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== VoltSense: Emerald Energy theme ===== -->
+
+    <!-- Main brand colours -->
+    <color name="primary">#064E3B</color>          <!-- Dark emerald: title bar, headers -->
+    <color name="secondary">#059669</color>        <!-- Emerald: main buttons, icons -->
+    <color name="accent">#FBBF24</color>           <!-- Amber: final cost, Save button, logo -->
+
+    <!-- Backgrounds -->
+    <color name="background">#F0F9F7</color>       <!-- Page background (light mint) -->
+    <color name="card">#FFFFFF</color>             <!-- Card background -->
+    <color name="mint_light">#D1FAE5</color>       <!-- Soft highlights, badges -->
+    <color name="mint_border">#A7F3D0</color>      <!-- Input and card borders -->
+    <color name="divider">#E6F4EF</color>          <!-- Lines between rows -->
+
+    <!-- Text -->
+    <color name="text_primary">#0F2A22</color>     <!-- Main text (almost black green) -->
+    <color name="text_secondary">#4B635B</color>   <!-- Labels and hints -->
+    <color name="text_on_primary">#FFFFFF</color>  <!-- Text on dark green -->
+
+    <!-- Instruction tip box -->
+    <color name="tip_background">#FFFBEB</color>
+    <color name="tip_border">#FDE68A</color>
+    <color name="tip_text">#78350F</color>
+
+    <!-- Error / delete -->
+    <color name="error">#B91C1C</color>
+
+    <!-- Basic colours (kept from the template) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+</resources>

@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--  Base application theme: LIGHT mode with a dark green title bar (ActionBar)  -->
+    <style name="Base.Theme.Ind_Lab_AssignmentMNasrullah" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!--  Brand colours (from colors.xml)  -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!--  Page background and text colours  -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <!--  Status bar (top) and navigation bar (bottom)  -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/primary</item>
+        <!--  Keep the title bar below the status bar on Android 15+ phones  -->
+        <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
+        <!--  Stop the phone from auto-darkening the app in dark mode  -->
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+    <style name="Theme.Ind_Lab_AssignmentMNasrullah" parent="Base.Theme.Ind_Lab_AssignmentMNasrullah"/>
+</resources>

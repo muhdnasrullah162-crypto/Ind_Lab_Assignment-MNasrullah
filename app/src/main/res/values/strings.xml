@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== App identity ===== -->
+    <string name="app_name">VoltSense</string>
+    <string name="app_tagline">Track Every Kilowatt, Master Every Bill.</string>
+    <string name="app_version">Version 1.0</string>
+    <string name="logo_description">VoltSense logo</string>
+
+    <!-- ===== Page titles (shown in the title bar) ===== -->
+    <string name="title_history">Bill History</string>
+    <string name="title_detail">Bill Details</string>
+    <string name="title_about">About VoltSense</string>
+
+    <!-- ===== Calculator page ===== -->
+    <string name="instructions_short" formatted="false">How to use: choose a billing month, enter your electricity usage in kWh (1 to 1000), slide to pick a rebate (0% to 5%), then tap Calculate Bill.</string>
+    <string name="label_month">Billing month</string>
+    <string name="label_units">Electricity used (kWh)</string>
+    <string name="hint_units">e.g. 350</string>
+    <string name="unit_kwh">kWh</string>
+    <string name="helper_units">Whole number from 1 to 1000</string>
+    <string name="label_rebate">Rebate</string>
+    <string name="rebate_value">%1$d%%</string>
+    <string name="rebate_min" formatted="false">0%</string>
+    <string name="rebate_max" formatted="false">5%</string>
+    <string name="btn_calculate">Calculate Bill</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_save">Save Record</string>
+    <string name="btn_history">Bill History</string>
+    <string name="btn_about">About</string>
+
+    <!-- Results -->
+    <string name="result_title">Bill result for %1$s</string>
+    <string name="result_placeholder">Enter your details and tap Calculate Bill to see your result here.</string>
+    <string name="label_total">Total charges</string>
+    <string name="label_rebate_savings">Rebate savings (%1$d%%)</string>
+    <string name="label_final">Final electricity cost</string>
+    <string name="money_format">RM %1$s</string>
+    <string name="money_minus_format">- RM %1$s</string>
+
+    <!-- Validation and notices -->
+    <string name="error_units_empty">Please enter the electricity used in kWh.</string>
+    <string name="error_units_invalid">Please enter a whole number only (no decimals, letters or symbols).</string>
+    <string name="error_units_range">Electricity used must be between 1 and 1000 kWh.</string>
+    <string name="msg_calculate_first">Please tap Calculate Bill before saving.</string>
+    <string name="msg_input_changed">Your input changed. Please tap Calculate Bill again before saving.</string>
+    <string name="msg_saved">%1$s record saved.</string>
+    <string name="msg_replaced">%1$s record replaced.</string>
+    <string name="msg_save_failed">Could not save the record. Please try again.</string>
+    <string name="msg_reset">Form cleared.</string>
+
+    <!-- Replace dialog -->
+    <string name="dialog_replace_title">Replace record?</string>
+    <string name="dialog_replace_message">%1$s already has a saved billing record. Would you like to replace the existing record?</string>
+    <string name="btn_replace">Replace</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- ===== Bill History page ===== -->
+    <string name="history_count_label">saved billing records</string>
+    <string name="history_hint">Sorted from January to December. Tap a record to see full details.</string>
+    <string name="history_empty">No bills saved yet. Calculate a bill and tap Save Record.</string>
+    <string name="btn_back_calculator">Back to Calculator</string>
+
+    <!-- ===== Bill Details page ===== -->
+    <string name="detail_header">%1$s bill</string>
+    <string name="detail_subtitle">Final cost after %1$d%% rebate</string>
+    <string name="label_units_short">Electricity used</string>
+    <string name="label_rebate_percent">Rebate</string>
+    <string name="label_final_short">Final cost</string>
+    <string name="label_rebate_savings_short">Rebate savings</string>
+    <string name="units_format">%1$d kWh</string>
+    <string name="btn_edit">Edit Record</string>
+    <string name="btn_delete">Delete Record</string>
+    <string name="btn_back_history">Back to History</string>
+    <string name="dialog_edit_title">Edit Billing Record</string>
+    <string name="btn_update">Update</string>
+    <string name="dialog_delete_title">Delete record?</string>
+    <string name="dialog_delete_message">Are you sure you want to delete the %1$s record? This cannot be undone.</string>
+    <string name="btn_delete_confirm">Delete</string>
+    <string name="msg_updated">Record updated.</string>
+    <string name="msg_deleted">Record deleted.</string>
+    <string name="msg_duplicate_month">%1$s already has a saved record. Please choose another month.</string>
+    <string name="msg_record_not_found">Record not found. It may have been deleted.</string>
+
+    <!-- ===== About page ===== -->
+    <string name="about_description">VoltSense estimates your monthly electricity bill using block tariff rates, applies your rebate, and keeps your bills saved on your phone so you can review, edit or delete them anytime. All calculations work offline.</string>
+    <string name="about_developer">Developer</string>
+    <string name="photo_description">Photo of the developer</string>
+    <string name="label_name">Full name</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="label_class">Class</string>
+    <string name="label_course">Course</string>
+    <string name="label_university">University</string>
+    <string name="student_name">Muhammad Nasrullah Bin Ismail</string>
+    <string name="student_id">2023918463</string>
+    <string name="student_class">NBCS2408A</string>
+    <string name="course_code_name">ICT602 Mobile Technology and Development</string>
+    <string name="university">UiTM Shah Alam</string>
+
+    <string name="about_instructions_title">How to use VoltSense</string>
+    <string name="instruction_1">Choose the billing month from the list.</string>
+    <string name="instruction_2">Enter the electricity used in kWh (whole number, 1 to 1000).</string>
+    <string name="instruction_3" formatted="false">Slide the rebate bar to choose a rebate from 0% to 5%.</string>
+    <string name="instruction_4">Tap Calculate Bill to see the total charges and final cost.</string>
+    <string name="instruction_5">Tap Save Record to keep the bill. Saving the same month again asks if you want to replace it.</string>
+    <string name="instruction_6">Open Bill History and tap a month to view, edit or delete that record.</string>
+
+    <!-- GitHub link: we will confirm this URL after creating the repository (Step 81) -->
+    <string name="github_url">https://github.com/muhdnasrullah162-crypto/Ind_Lab_Assignment-MNasrullah</string>
+    <string name="btn_github">View Source on GitHub</string>
+    <string name="msg_no_browser">No web browser found to open the link.</string>
+    <string name="msg_no_url">The GitHub link is not available yet.</string>
+    <string name="copyright_format">© 2026 %1$s. All rights reserved.</string>
+    <string name="developed_for">Developed for ICT602, UiTM Shah Alam.</string>
+
+    <!-- ===== Billing months (used by the Spinner) ===== -->
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+</resources>

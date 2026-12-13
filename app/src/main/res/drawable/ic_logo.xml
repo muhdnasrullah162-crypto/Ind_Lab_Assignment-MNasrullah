@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- VoltSense logo: amber circle with a dark green lightning bolt -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Outer amber circle (radius 24, centre 24,24) -->
+    <path
+        android:fillColor="@color/accent"
+        android:pathData="M24,0 A24,24 0 1,1 23.99,0 Z" />
+
+    <!-- Thin lighter ring for depth -->
+    <path
+        android:strokeColor="#FDE68A"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M24,3 A21,21 0 1,1 23.99,3 Z" />
+
+    <!-- Lightning bolt in dark emerald -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M26,8 L13,27 L22,27 L20,40 L35,20 L26,20 Z" />
+
+</vector>
