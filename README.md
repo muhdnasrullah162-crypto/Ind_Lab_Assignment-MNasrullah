@@ -48,6 +48,21 @@ Example: 350 kWh with a 2% rebate gives total charges of RM 102.80 and a final c
 3. **Detail**: full breakdown of one bill, with Edit and Delete
 4. **About**: developer photo and details, course, copyright, GitHub link and instructions
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01-main.jpg" width="220" alt="Main screen"><br>Main</td>
+    <td align="center"><img src="docs/screenshots/02-result.jpg" width="220" alt="Calculation result"><br>Result</td>
+    <td align="center"><img src="docs/screenshots/03-error.jpg" width="220" alt="Error message"><br>Error message</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/04-history.jpg" width="220" alt="History list"><br>History</td>
+    <td align="center"><img src="docs/screenshots/05-detail.jpg" width="220" alt="Bill detail"><br>Detail</td>
+    <td align="center"><img src="docs/screenshots/06-about.jpg" width="220" alt="About page"><br>About</td>
+  </tr>
+</table>
+
 ## How to run
 
 1. Clone this repository or download it as a ZIP.
